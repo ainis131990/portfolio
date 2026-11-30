@@ -262,20 +262,6 @@ images: [
     archiveOnly: true
   },
   {
-    id: "LVNM",
-    title: "National History Museum of Latvia",
-    tags: ["branding", "visual identity"],
-    subtitle: "Business card proposal",
-    description: "",
-    year: "2023",
- images: [
- ARCH5
-],
-    color: "#000000",
-    aspectRatio: "portrait",
-    archiveOnly: true
-  },
-  {
     id: "Merks",
     title: "Merks majas",
     tags: ["branding", "visual identity"],
